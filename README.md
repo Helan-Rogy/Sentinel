@@ -9,9 +9,6 @@ It combines endpoint telemetry, behavioral analysis, entropy-based
 detection, rule-based scoring, machine learning classification, and
 LLM-assisted analysis into a unified detection pipeline.
 
-## Architecture Overview
-
-![Sentinel Architecture](docs/architecture.png)
 
 Sentinel consists of six major subsystems:
 
@@ -303,11 +300,5 @@ Sentinel's architecture defines the major subsystems and their
 interactions. Implementation completeness, deployment configuration,
 supported operating systems, and production readiness should be verified
 against the source code.
-
-## License
-
-Add the applicable project license here.
-
-------------------------------------------------------------------------
 
 **Sentinel --- Monitor. Detect. Analyze. Respond.**
