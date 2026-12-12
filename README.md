@@ -1,4 +1,4 @@
-# Sentinel --- Intelligent Endpoint Detection & Incident Response Platform
+#  Aegis Sentinel --- Intelligent Endpoint Detection & Incident Response Platform
 
 Sentinel is a modular Endpoint Detection and Response (EDR) platform
 designed to monitor endpoint activity, detect suspicious behavior,
